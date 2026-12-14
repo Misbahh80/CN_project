@@ -1,4 +1,4 @@
-# CN_project
+# Computer Network_project
 # National Disaster Emergency Communication & Coordination Network
 
 > A Resilient Multi-City Network for Emergency Information, Communication and Coordination
